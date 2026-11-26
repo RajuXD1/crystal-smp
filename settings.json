@@ -6,8 +6,8 @@
     "type": "offline"
   },
   "server": {
-    "ip": "DPSSMP.aternos.me",
-    "port": 58840,
+    "ip": "CrystalStrengthSMP.aternos.me",
+    "port": 18178,
     "version": "1.20.1",
     "try-creative": false
   },
